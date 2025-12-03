@@ -1,0 +1,437 @@
+{
+  "uuid": "f3e289a3-c1d5-4435-a406-5ed6efbb6d85",
+  "lastMigration": 33,
+  "name": "HelioAndes API Simple",
+  "endpointPrefix": "api/v1",
+  "latency": 0,
+  "port": 3002,
+  "hostname": "",
+  "routes": [
+    {
+      "uuid": "48440e41-f0dc-4384-aa12-29baa695e3ad",
+      "documentation": "Obtener todos los servicios",
+      "method": "get",
+      "endpoint": "servicios",
+      "responses": [
+        {
+          "uuid": "fa85ffd3-3516-4c2e-a050-df22a65c31ff",
+          "body": "[\n  {\n    \"id\": 1,\n    \"nombre\": \"Estudio Energético\",\n    \"categoria\": \"Consultoría\",\n    \"precio\": 50000,\n    \"duracion\": \"3-5 días\",\n    \"descripcion\": \"Análisis completo del consumo energético de tu hogar o empresa\",\n    \"imagen\": \"/assets/images/estudio.png\",\n    \"caracteristicas\": [\n      \"Análisis de consumo histórico\",\n      \"Evaluación del potencial solar\",\n      \"Dimensionamiento óptimo del sistema\",\n      \"Estudio de rentabilidad\",\n      \"Informe técnico detallado\"\n    ],\n    \"estado\": \"activo\",\n    \"fechaCreacion\": \"2024-01-15\",\n    \"vendidos\": 45,\n    \"rating\": 4.8\n  },\n  {\n    \"id\": 2,\n    \"nombre\": \"Instalación Certificada\",\n    \"categoria\": \"Instalación\",\n    \"precio\": 150000,\n    \"duracion\": \"1-3 días\",\n    \"descripcion\": \"Instalación profesional de sistemas solares con certificación SEC\",\n    \"imagen\": \"/assets/images/instalacion.png\",\n    \"caracteristicas\": [\n      \"Instalación por técnicos certificados\",\n      \"Cumplimiento normativa SEC\",\n      \"Pruebas de funcionamiento\",\n      \"Documentación completa\",\n      \"Garantía de instalación\"\n    ],\n    \"estado\": \"activo\",\n    \"fechaCreacion\": \"2024-01-10\",\n    \"vendidos\": 28,\n    \"rating\": 4.9\n  },\n  {\n    \"id\": 3,\n    \"nombre\": \"Monitoreo Solar\",\n    \"categoria\": \"Monitoreo\",\n    \"precio\": 25000,\n    \"duracion\": \"Mensual\",\n    \"descripcion\": \"Monitoreo continuo del rendimiento de tu sistema solar\",\n    \"imagen\": \"/assets/images/monitoreo.png\",\n    \"caracteristicas\": [\n      \"Monitoreo 24/7\",\n      \"Reportes mensuales\",\n      \"Alertas automáticas\",\n      \"App móvil incluida\",\n      \"Soporte técnico\"\n    ],\n    \"estado\": \"activo\",\n    \"fechaCreacion\": \"2024-02-01\",\n    \"vendidos\": 67,\n    \"rating\": 4.6\n  },\n  {\n    \"id\": 4,\n    \"nombre\": \"Mantención Preventiva\",\n    \"categoria\": \"Mantención\",\n    \"precio\": 35000,\n    \"duracion\": \"4 horas\",\n    \"descripcion\": \"Mantención preventiva para maximizar el rendimiento de tu sistema\",\n    \"imagen\": \"/assets/images/mantencion.png\",\n    \"caracteristicas\": [\n      \"Limpieza de paneles\",\n      \"Revisión de conexiones\",\n      \"Medición de rendimiento\",\n      \"Informe de estado\",\n      \"Recomendaciones técnicas\"\n    ],\n    \"estado\": \"activo\",\n    \"fechaCreacion\": \"2024-01-20\",\n    \"vendidos\": 33,\n    \"rating\": 4.7\n  }\n]",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "Lista de servicios",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true
+        }
+      ],
+      "responseMode": "SEQUENTIAL",
+      "type": "http",
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "76250590-e5de-428d-ad6a-674dd0d344d0",
+      "documentation": "Obtener un servicio por ID",
+      "method": "get",
+      "endpoint": "servicios/:id",
+      "responses": [
+        {
+          "uuid": "0a8cd11c-2f62-4670-9139-532800a1a04b",
+          "body": "{\n  \"id\": 1,\n  \"nombre\": \"Estudio Energético\",\n  \"categoria\": \"Consultoría\",\n  \"precio\": 50000,\n  \"duracion\": \"3-5 días\",\n  \"descripcion\": \"Análisis completo del consumo energético de tu hogar o empresa. Incluye evaluación detallada del potencial solar de tu propiedad, dimensionamiento óptimo del sistema según tus necesidades específicas y análisis de viabilidad económica.\",\n  \"imagen\": \"/assets/images/estudio.png\",\n  \"caracteristicas\": [\n    \"Análisis de consumo histórico de los últimos 12 meses\",\n    \"Evaluación del potencial solar mediante mediciones in situ\",\n    \"Dimensionamiento óptimo del sistema fotovoltaico\",\n    \"Estudio de rentabilidad y tiempo de recuperación\",\n    \"Informe técnico detallado con recomendaciones\",\n    \"Asesoría personalizada post-estudio\"\n  ],\n  \"estado\": \"activo\",\n  \"fechaCreacion\": \"2024-01-15\",\n  \"vendidos\": 45,\n  \"rating\": 4.8\n}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "Detalle servicio ID 1",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [
+            {
+              "target": "params",
+              "modifier": "id",
+              "value": "1",
+              "invert": false,
+              "operator": "equals"
+            }
+          ],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": false
+        },
+        {
+          "uuid": "d8c89c00-cf60-4e73-be88-d7fe55e4a3b8",
+          "body": "{\n  \"id\": 2,\n  \"nombre\": \"Instalación Certificada\",\n  \"categoria\": \"Instalación\",\n  \"precio\": 150000,\n  \"duracion\": \"1-3 días\",\n  \"descripcion\": \"Instalación profesional de sistemas solares con certificación SEC. Realizada por técnicos especializados y certificados, garantizando el cumplimiento de todas las normativas vigentes.\",\n  \"imagen\": \"/assets/images/instalacion.png\",\n  \"caracteristicas\": [\n    \"Instalación por técnicos certificados SEC\",\n    \"Cumplimiento estricto de normativa chilena\",\n    \"Pruebas exhaustivas de funcionamiento\",\n    \"Documentación completa para SEC\",\n    \"Garantía de instalación por 2 años\",\n    \"Capacitación básica al usuario\"\n  ],\n  \"estado\": \"activo\",\n  \"fechaCreacion\": \"2024-01-10\",\n  \"vendidos\": 28,\n  \"rating\": 4.9\n}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "Detalle servicio ID 2",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [
+            {
+              "target": "params",
+              "modifier": "id",
+              "value": "2",
+              "invert": false,
+              "operator": "equals"
+            }
+          ],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": false
+        },
+        {
+          "uuid": "e9f89d01-df71-4e74-cf99-d8gf66f5b9c9",
+          "body": "{\n  \"id\": 3,\n  \"nombre\": \"Monitoreo Solar\",\n  \"categoria\": \"Monitoreo\",\n  \"precio\": 25000,\n  \"duracion\": \"Mensual\",\n  \"descripcion\": \"Monitoreo continuo del rendimiento de tu sistema solar. Incluye seguimiento en tiempo real, reportes mensuales detallados y alertas preventivas automáticas.\",\n  \"imagen\": \"/assets/images/monitoreo.png\",\n  \"caracteristicas\": [\n    \"Monitoreo 24/7 en tiempo real\",\n    \"Reportes mensuales detallados de producción\",\n    \"Alertas automáticas de bajo rendimiento\",\n    \"App móvil incluida con notificaciones\",\n    \"Soporte técnico por chat y email\",\n    \"Histórico de generación ilimitado\"\n  ],\n  \"estado\": \"activo\",\n  \"fechaCreacion\": \"2024-02-01\",\n  \"vendidos\": 67,\n  \"rating\": 4.6\n}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "Detalle servicio ID 3",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [
+            {
+              "target": "params",
+              "modifier": "id",
+              "value": "3",
+              "invert": false,
+              "operator": "equals"
+            }
+          ],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": false
+        },
+        {
+          "uuid": "f0g90e02-eg82-5f85-dg00-e9hg77g6c0d0",
+          "body": "{\n  \"id\": 4,\n  \"nombre\": \"Mantención Preventiva\",\n  \"categoria\": \"Mantención\",\n  \"precio\": 35000,\n  \"duracion\": \"4 horas\",\n  \"descripcion\": \"Mantención preventiva para maximizar el rendimiento de tu sistema. Incluye limpieza profesional de paneles, revisión completa de conexiones y medición detallada de rendimiento.\",\n  \"imagen\": \"/assets/images/mantencion.png\",\n  \"caracteristicas\": [\n    \"Limpieza profesional de paneles solares\",\n    \"Revisión exhaustiva de conexiones eléctricas\",\n    \"Medición de rendimiento y eficiencia\",\n    \"Informe de estado completo del sistema\",\n    \"Recomendaciones técnicas personalizadas\",\n    \"Detección temprana de fallas potenciales\"\n  ],\n  \"estado\": \"activo\",\n  \"fechaCreacion\": \"2024-01-20\",\n  \"vendidos\": 33,\n  \"rating\": 4.7\n}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "Detalle servicio ID 4",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [
+            {
+              "target": "params",
+              "modifier": "id",
+              "value": "4",
+              "invert": false,
+              "operator": "equals"
+            }
+          ],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": false
+        },
+        {
+          "uuid": "c08d1768-aac7-4d62-9ff8-f3aab5c7d2fa",
+          "body": "{\n  \"error\": \"Servicio no encontrado\",\n  \"message\": \"El servicio con ID {{urlParam 'id'}} no existe\"\n}",
+          "latency": 0,
+          "statusCode": 404,
+          "label": "Servicio no encontrado",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true
+        }
+      ],
+      "responseMode": "SEQUENTIAL",
+      "type": "http",
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "b5c6fc97-8d3e-459e-843e-3ddb925f71a4",
+      "documentation": "Obtener todos los planes",
+      "method": "get",
+      "endpoint": "planes",
+      "responses": [
+        {
+          "uuid": "5d87f090-d226-4949-9164-33d8189e85c7",
+          "body": "[\n  {\n    \"id\": 1,\n    \"nombre\": \"Plan Básico\",\n    \"categoria\": \"Residencial\",\n    \"potencia\": \"3-5 kW\",\n    \"precio\": 1200000,\n    \"precioUSD\": 1500,\n    \"descripcion\": \"Ideal para hogares pequeños y medianos\",\n    \"imagen\": \"/assets/images/plan-basico.png\",\n    \"incluye\": [\n      \"Estudio energético\",\n      \"6-12 paneles solares\",\n      \"Inversor básico\",\n      \"Instalación certificada\",\n      \"Garantía 12 meses\"\n    ],\n    \"caracteristicas\": {\n      \"paneles\": \"6-12 unidades\",\n      \"inversor\": \"Monofásico 5kW\",\n      \"bateria\": \"Opcional\",\n      \"monitoreo\": \"Básico\",\n      \"mantencion\": \"1 vez al año\"\n    },\n    \"estado\": \"activo\",\n    \"fechaCreacion\": \"2024-01-15\",\n    \"vendidos\": 23,\n    \"rating\": 4.5,\n    \"tiempoInstalacion\": \"2-3 días\",\n    \"ahorroEstimado\": \"30-50%\",\n    \"payback\": \"5-7 años\"\n  },\n  {\n    \"id\": 2,\n    \"nombre\": \"Plan Intermedio\",\n    \"categoria\": \"Residencial\",\n    \"potencia\": \"5-10 kW\",\n    \"precio\": 2200000,\n    \"precioUSD\": 2750,\n    \"descripcion\": \"Para hogares con mayor consumo energético\",\n    \"imagen\": \"/assets/images/plan-intermedio.png\",\n    \"incluye\": [\n      \"Estudio energético avanzado\",\n      \"12-24 paneles solares\",\n      \"Inversor híbrido\",\n      \"Sistema de baterías\",\n      \"Instalación certificada\",\n      \"Monitoreo básico\",\n      \"Garantía 24 meses\"\n    ],\n    \"caracteristicas\": {\n      \"paneles\": \"12-24 unidades\",\n      \"inversor\": \"Híbrido 10kW\",\n      \"bateria\": \"5-10 kWh\",\n      \"monitoreo\": \"Intermedio\",\n      \"mantencion\": \"2 veces al año\"\n    },\n    \"estado\": \"activo\",\n    \"fechaCreacion\": \"2024-01-10\",\n    \"vendidos\": 15,\n    \"rating\": 4.7,\n    \"tiempoInstalacion\": \"3-5 días\",\n    \"ahorroEstimado\": \"50-70%\",\n    \"payback\": \"4-6 años\"\n  },\n  {\n    \"id\": 3,\n    \"nombre\": \"Plan Premium\",\n    \"categoria\": \"Comercial\",\n    \"potencia\": \"10-30 kW\",\n    \"precio\": 4500000,\n    \"precioUSD\": 5625,\n    \"descripcion\": \"Solución completa para empresas y grandes hogares\",\n    \"imagen\": \"/assets/images/plan-premium.png\",\n    \"incluye\": [\n      \"Estudio energético completo\",\n      \"24-60 paneles solares premium\",\n      \"Inversor comercial\",\n      \"Sistema de baterías avanzado\",\n      \"Instalación certificada\",\n      \"Monitoreo avanzado 24/7\",\n      \"Mantención preventiva\",\n      \"Garantía 36 meses\",\n      \"Soporte técnico prioritario\"\n    ],\n    \"caracteristicas\": {\n      \"paneles\": \"24-60 unidades\",\n      \"inversor\": \"Trifásico 30kW\",\n      \"bateria\": \"20-50 kWh\",\n      \"monitoreo\": \"Avanzado 24/7\",\n      \"mantencion\": \"4 veces al año\"\n    },\n    \"estado\": \"activo\",\n    \"fechaCreacion\": \"2024-02-01\",\n    \"vendidos\": 8,\n    \"rating\": 4.9,\n    \"tiempoInstalacion\": \"5-10 días\",\n    \"ahorroEstimado\": \"70-90%\",\n    \"payback\": \"3-5 años\"\n  },\n  {\n    \"id\": 4,\n    \"nombre\": \"Plan Empresarial\",\n    \"categoria\": \"Industrial\",\n    \"potencia\": \"30+ kW\",\n    \"precio\": 8500000,\n    \"precioUSD\": 10625,\n    \"descripcion\": \"Solución industrial para grandes consumos\",\n    \"imagen\": \"/assets/images/plan-empresarial.png\",\n    \"incluye\": [\n      \"Estudio de factibilidad completo\",\n      \"60+ paneles solares industriales\",\n      \"Múltiples inversores\",\n      \"Sistema de almacenamiento masivo\",\n      \"Instalación industrial certificada\",\n      \"Monitoreo SCADA\",\n      \"Contrato de mantención\",\n      \"Garantía extendida 60 meses\",\n      \"Soporte técnico 24/7\",\n      \"Gestión de permisos\"\n    ],\n    \"caracteristicas\": {\n      \"paneles\": \"60+ unidades\",\n      \"inversor\": \"Múltiples trifásicos\",\n      \"bateria\": \"100+ kWh\",\n      \"monitoreo\": \"SCADA avanzado\",\n      \"mantencion\": \"Mensual\"\n    },\n    \"estado\": \"activo\",\n    \"fechaCreacion\": \"2024-01-20\",\n    \"vendidos\": 3,\n    \"rating\": 5.0,\n    \"tiempoInstalacion\": \"15-30 días\",\n    \"ahorroEstimado\": \"80-95%\",\n    \"payback\": \"2-4 años\"\n  }\n]",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "Lista de planes",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true
+        }
+      ],
+      "responseMode": "SEQUENTIAL",
+      "type": "http",
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "8aa1b2bc-b43f-4a3e-a5d5-519a1c1f7611",
+      "documentation": "Obtener un plan por ID",
+      "method": "get",
+      "endpoint": "planes/:id",
+      "responses": [
+        {
+          "uuid": "cbc1fae3-ad10-4cc0-9cb7-2d56507f0560",
+          "body": "{\n  \"id\": 1,\n  \"nombre\": \"Plan Básico\",\n  \"categoria\": \"Residencial\",\n  \"potencia\": \"3-5 kW\",\n  \"precio\": 1200000,\n  \"precioUSD\": 1500,\n  \"descripcion\": \"Plan ideal para hogares pequeños y medianos que buscan iniciarse en la energía solar. Perfecto para familias de 2-4 personas con consumo energético moderado.\",\n  \"imagen\": \"/assets/images/plan-basico.png\",\n  \"incluye\": [\n    \"Estudio energético personalizado\",\n    \"6-12 paneles solares monocristalinos\",\n    \"Inversor monofásico de alta eficiencia\",\n    \"Instalación certificada por técnicos SEC\",\n    \"Garantía integral de 12 meses\",\n    \"Manual de usuario y capacitación básica\"\n  ],\n  \"caracteristicas\": {\n    \"paneles\": \"6-12 unidades (450W c/u)\",\n    \"inversor\": \"Monofásico 5kW - Eficiencia 97%\",\n    \"bateria\": \"Opcional (disponible por separado)\",\n    \"monitoreo\": \"App móvil básica\",\n    \"mantencion\": \"1 revisión anual incluida\"\n  },\n  \"estado\": \"activo\",\n  \"fechaCreacion\": \"2024-01-15\",\n  \"vendidos\": 23,\n  \"rating\": 4.5,\n  \"tiempoInstalacion\": \"2-3 días\",\n  \"ahorroEstimado\": \"30-50%\",\n  \"payback\": \"5-7 años\"\n}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "Detalle plan ID 1",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [
+            {
+              "target": "params",
+              "modifier": "id",
+              "value": "1",
+              "invert": false,
+              "operator": "equals"
+            }
+          ],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": false
+        },
+        {
+          "uuid": "6bcc40da-904e-49a2-8ee2-a57ea1a64401",
+          "body": "{\n  \"id\": 2,\n  \"nombre\": \"Plan Intermedio\",\n  \"categoria\": \"Residencial\",\n  \"potencia\": \"5-10 kW\",\n  \"precio\": 2200000,\n  \"precioUSD\": 2750,\n  \"descripcion\": \"Plan para hogares con mayor consumo energético que requieren mayor independencia de la red eléctrica. Incluye sistema de almacenamiento básico.\",\n  \"imagen\": \"/assets/images/plan-intermedio.png\",\n  \"incluye\": [\n    \"Estudio energético avanzado con simulación 3D\",\n    \"12-24 paneles solares premium\",\n    \"Inversor híbrido con gestión de baterías\",\n    \"Sistema de baterías de litio\",\n    \"Instalación certificada con optimizadores\",\n    \"Sistema de monitoreo en tiempo real\",\n    \"Garantía extendida de 24 meses\"\n  ],\n  \"caracteristicas\": {\n    \"paneles\": \"12-24 unidades (450-500W c/u)\",\n    \"inversor\": \"Híbrido 10kW - Gestión inteligente\",\n    \"bateria\": \"5-10 kWh - Litio-ferro-fosfato\",\n    \"monitoreo\": \"App avanzada + Portal web\",\n    \"mantencion\": \"2 revisiones anuales incluidas\"\n  },\n  \"estado\": \"activo\",\n  \"fechaCreacion\": \"2024-01-10\",\n  \"vendidos\": 15,\n  \"rating\": 4.7,\n  \"tiempoInstalacion\": \"3-5 días\",\n  \"ahorroEstimado\": \"50-70%\",\n  \"payback\": \"4-6 años\"\n}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "Detalle plan ID 2",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [
+            {
+              "target": "params",
+              "modifier": "id",
+              "value": "2",
+              "invert": false,
+              "operator": "equals"
+            }
+          ],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": false
+        },
+        {
+          "uuid": "b70323a1-5c14-4370-9314-6a065f0f2424",
+          "body": "{\n  \"error\": \"Plan no encontrado\",\n  \"message\": \"El plan con ID {{urlParam 'id'}} no existe\"\n}",
+          "latency": 0,
+          "statusCode": 404,
+          "label": "Plan no encontrado",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ],
+          "bodyType": "INLINE",
+          "crudKey": "id",
+          "callbacks": [],
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true
+        }
+      ],
+      "responseMode": "SEQUENTIAL",
+      "type": "http",
+      "streamingMode": null,
+      "streamingInterval": 0
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "tlsOptions": {
+    "enabled": false,
+    "type": "PFX",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [
+    {
+      "key": "Access-Control-Allow-Origin",
+      "value": "*"
+    },
+    {
+      "key": "Access-Control-Allow-Methods",
+      "value": "GET,POST,PUT,DELETE,OPTIONS"
+    },
+    {
+      "key": "Access-Control-Allow-Headers",
+      "value": "Content-Type,Authorization"
+    }
+  ],
+  "proxyReqHeaders": [],
+  "proxyResHeaders": [],
+  "data": [],
+  "folders": [],
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "48440e41-f0dc-4384-aa12-29baa695e3ad"
+    },
+    {
+      "type": "route",
+      "uuid": "76250590-e5de-428d-ad6a-674dd0d344d0"
+    },
+    {
+      "type": "route",
+      "uuid": "b5c6fc97-8d3e-459e-843e-3ddb925f71a4"
+    },
+    {
+      "type": "route",
+      "uuid": "8aa1b2bc-b43f-4a3e-a5d5-519a1c1f7611"
+    }
+  ],
+  "callbacks": [],
+  "proxyRemovePrefix": false
+}
